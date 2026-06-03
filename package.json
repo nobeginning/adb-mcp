@@ -1,0 +1,33 @@
+{
+  "name": "adb-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Android Debug Bridge — read logcat, dump UI hierarchy, list devices, execute shell commands",
+  "type": "module",
+  "main": "adb-mcp.mjs",
+  "bin": {
+    "adb-mcp": "./adb-mcp.mjs"
+  },
+  "files": [
+    "adb-mcp.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "adb",
+    "android",
+    "logcat",
+    "uiautomator",
+    "debugging",
+    "android-debug-bridge"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jieyue/adb-mcp"
+  },
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=18"
+  }
+}
