@@ -36,7 +36,7 @@ sudo apt install adb
 
 ```bash
 # Clone the repo
-git clone https://github.com/jieyue/adb-mcp.git
+git clone https://github.com/nobeginning/adb-mcp.git
 cd adb-mcp
 
 # No dependencies required — runs directly with Node.js
