@@ -5,6 +5,8 @@
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D18-green.svg)](https://nodejs.org/)
 
+English | [简体中文](README.zh-cn.md)
+
 ## Features
 
 - **`adb_devices`** — List all connected Android devices with serial, model, and state
