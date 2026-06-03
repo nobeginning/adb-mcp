@@ -197,4 +197,4 @@ PRs and issues welcome! Please:
 
 ## License
 
-[Apache 2.0](LICENSE) © 2026 jieyue
+[Apache 2.0](LICENSE) © 2026 nobeginning
